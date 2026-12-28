@@ -1,0 +1,13 @@
+GCP (Google Cloud Platform)
+
+==========================
+
+Provider: Google
+Overview: GCP is known for data analytics, machine learning, Kubernetes, and cloud infrastructure.
+Popular services:
+Compute Engine: Virtual servers
+Cloud Storage: Object storage
+Cloud SQL: Managed relational databases
+Cloud Run: Serverless application hosting
+BigQuery: Data analytics
+Best for: Data analytics, AI/ML, containerized applications, and modern cloud-native development.
