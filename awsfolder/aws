@@ -1,0 +1,14 @@
+AWS (Amazon Web Services)
+
+========================
+
+Provider: Amazon
+Overview: AWS offers a wide range of cloud services for building, deploying, and managing applications.
+Popular services:
+EC2: Virtual servers
+S3: Object storage
+RDS: Managed relational databases
+Lambda: Serverless computing
+IAM: Identity and access management
+Best for: Web applications, enterprise systems, DevOps, and scalable infrastructure.
+Visit official page for more information.
